@@ -1,0 +1,23 @@
+{
+  "name": "todo-list-backend",
+  "version": "1.0.0",
+  "description": "A Node.js + Express + MongoDB(Mongoose) Todo List backend with RESTful APIs.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "NODE_ENV=development node server.js"
+  },
+  "keywords": [
+    "todo",
+    "express",
+    "mongoose",
+    "mongodb",
+    "rest"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "mongoose": "^8.15.1"
+  }
+}
